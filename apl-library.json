@@ -1,0 +1,20 @@
+{
+  "name": "adf_lib",
+  "package": "adf_lib",
+  "version": "1.0.0",
+  "title": "مكتبة adf_lib للغة APL",
+  "description": "مكتبة adf_lib للغة APL. كلمات عربية للغة APL تلف حزمة adf_lib.",
+  "entry": "adf_lib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "adf_lib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "adf_lib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-adf_lib"
+}
