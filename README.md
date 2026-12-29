@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة adf_lib للغة APL
 
 مكتبة adf_lib للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adf_lib`.
